@@ -1,0 +1,43 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+
+<style>
+    .home-container {
+        max-width: 500px;
+        margin: 60px auto;
+        padding: 40px 30px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+        text-align: center;
+    }
+    .home-container h1 {
+        font-size: 2.2rem;
+        margin-bottom: 30px;
+        color: #333;
+        font-weight: 700;
+    }
+    .home-container .btn {
+        min-width: 120px;
+        font-size: 1.1rem;
+        padding: 10px 0;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        transition: background 0.2s;
+    }
+    .home-container .btn-primary:hover {
+        background: #0056b3;
+    }
+    .home-container .btn-success:hover {
+        background: #218838;
+    }
+</style>
+<div class="home-container">
+    <h1>Welcome Home</h1>
+    <div>
+        <a href="{% url 'login' %}" class="btn btn-primary">Login</a>
+        <a href="{% url 'signup' %}" class="btn btn-success" style="margin-left: 10px;">Sign Up</a>
+    </div>
+</div>
+{% endblock %}
